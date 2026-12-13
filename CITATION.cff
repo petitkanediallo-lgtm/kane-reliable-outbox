@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: Kane Reliable Outbox
+type: software
+message: "If you use this software, please cite Mamadou Kane Diallo and identify the version."
+authors:
+  - family-names: "Diallo"
+    given-names: "Mamadou Kane"
+    email: "petitkanediallo@gmail.com"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/petitkanediallo-lgtm/kane-reliable-outbox"

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kane Reliable Outbox · Démonstration</title><link rel="stylesheet" href="/demo/style.css">
+<main>
+<header><strong>KANE / RELIABLE OUTBOX</strong><span>0.1.0</span></header>
+<h1>Une coupure.<br>Un seul message.</h1>
+<p>Simulez la perte de la confirmation après l’enregistrement. Comparez la clé sur le téléphone et le serveur.</p>
+<form><label for="message">Message fictif</label><div class="row"><input id="message" maxlength="512" required value="Le colis est arrivé."><button id="add" disabled>Ajouter</button></div>
+<label><input id="pause" type="checkbox"> Suspendre les envois sur cet onglet</label>
+<label><input id="drop" type="checkbox"> Perdre la prochaine confirmation d’un nouveau message</label>
+<button type="button" id="sync" disabled>Synchroniser</button>
+<p role="status" id="status">Ouverture du stockage…</p></form>
+<article><section><h2>Téléphone · IndexedDB</h2><ol id="client"></ol></section><section><h2>Serveur · SQLite</h2><ol id="server"></ol></section></article>
+<footer>Mamadou Kane Diallo · Démo locale sans authentification. N’utilisez que des données fictives. Les 100 derniers messages sont affichés de chaque côté.</footer>
+</main><script type="module" src="/demo/app.js"></script></html>
